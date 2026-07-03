@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= product.name %> — DropVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #0a0a0a; color: #fff; }
+    a { color: inherit; text-decoration: none; }
+
+    header { background: rgba(10,10,10,0.9); border-bottom: 1px solid #1a1a1a; padding: 16px 0; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(20px); }
+    .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 24px; font-weight: 800; background: linear-gradient(135deg, #7c3aed, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { color: #999; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #fff; }
+    .cart-btn { background: #1a1a1a; border: 1px solid #333; color: #fff; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 14px; display: flex; align-items: center; gap: 6px; }
+    .cart-count { background: #7c3aed; color: #fff; border-radius: 50%; width: 18px; height: 18px; font-size: 11px; display: flex; align-items: center; justify-content: center; }
+
+    .breadcrumb { max-width: 1200px; margin: 0 auto; padding: 16px 24px; font-size: 13px; color: #666; }
+    .breadcrumb a { color: #999; }
+    .breadcrumb a:hover { color: #fff; }
+
+    .product-layout { max-width: 1200px; margin: 0 auto; padding: 0 24px 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+
+    /* Image Gallery */
+    .gallery { position: sticky; top: 80px; align-self: start; }
+    .main-image { width: 100%; aspect-ratio: 1; border-radius: 16px; overflow: hidden; background: #111; border: 1px solid #1a1a1a; margin-bottom: 12px; cursor: zoom-in; }
+    .main-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+    .main-image:hover img { transform: scale(1.1); }
+    .thumbnails { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+    .thumb { width: 80px; height: 80px; border-radius: 10px; overflow: hidden; cursor: pointer; border: 2px solid transparent; transition: border-color 0.2s, opacity 0.2s; opacity: 0.6; flex-shrink: 0; }
+    .thumb.active { border-color: #7c3aed; opacity: 1; }
+    .thumb:hover { opacity: 1; }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Product Info */
+    .product-info { padding-top: 8px; }
+    .badge-row { display: flex; gap: 8px; margin-bottom: 12px; }
+    .badge { padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; background: #7c3aed; }
+    .product-category { color: #666; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+    .product-title { font-size: 32px; font-weight: 700; line-height: 1.2; margin-bottom: 12px; }
+    .rating-row { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; font-size: 14px; color: #999; }
+    .stars { color: #f59e0b; font-size: 16px; }
+
+    .price-section { display: flex; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+    .price-big { font-size: 36px; font-weight: 800; color: #fff; }
+    .price-old { font-size: 18px; color: #666; text-decoration: line-through; }
+    .price-save { font-size: 14px; color: #22c55e; font-weight: 600; }
+
+    .shipping-note { color: #666; font-size: 13px; margin-bottom: 24px; padding: 12px; background: #111; border-radius: 8px; border: 1px solid #1a1a1a; }
+    .shipping-note span { color: #22c55e; font-weight: 600; }
+
+    .description { color: #ccc; font-size: 15px; line-height: 1.7; margin-bottom: 24px; }
+
+    .features-list { list-style: none; margin-bottom: 24px; }
+    .features-list li { padding: 8px 0; color: #ccc; font-size: 14px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #1a1a1a; }
+    .features-list li:last-child { border-bottom: none; }
+    .check-icon { color: #22c55e; font-size: 16px; flex-shrink: 0; }
+
+    .specs-table { width: 100%; margin-bottom: 24px; }
+    .specs-table td { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #1a1a1a; }
+    .specs-table td:first-child { color: #666; width: 40%; }
+    .specs-table td:last-child { color: #ccc; }
+
+    .add-to-cart { width: 100%; padding: 16px; background: linear-gradient(135deg, #7c3aed, #6d28d9); color: #fff; border: none; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; margin-bottom: 12px; }
+    .add-to-cart:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(124, 58, 237, 0.4); }
+    .add-to-cart:active { transform: translateY(0); }
+    .added-feedback { display: none; text-align: center; color: #22c55e; font-weight: 600; font-size: 14px; padding: 8px; }
+
+    .trust-badges { display: flex; gap: 16px; margin-top: 16px; padding: 16px; background: #111; border-radius: 12px; border: 1px solid #1a1a1a; }
+    .trust-badge { flex: 1; text-align: center; font-size: 12px; color: #999; }
+    .trust-badge .icon { font-size: 20px; margin-bottom: 4px; }
+
+    /* Related Products */
+    .related-section { max-width: 1200px; margin: 0 auto; padding: 40px 24px 80px; }
+    .related-section h2 { font-size: 24px; font-weight: 700; margin-bottom: 24px; }
+    .related-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .related-card { background: #111; border: 1px solid #1a1a1a; border-radius: 12px; overflow: hidden; transition: transform 0.3s; }
+    .related-card:hover { transform: translateY(-3px); }
+    .related-card img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+    .related-card-body { padding: 12px; }
+    .related-card-title { font-size: 13px; font-weight: 600; margin-bottom: 6px; line-height: 1.3; }
+    .related-card-price { font-size: 16px; font-weight: 700; }
+
+    .footer { border-top: 1px solid #1a1a1a; padding: 40px 24px; text-align: center; color: #666; font-size: 13px; }
+    .footer a { color: #7c3aed; }
+
+    @media (max-width: 768px) {
+      .product-layout { grid-template-columns: 1fr; gap: 24px; }
+      .gallery { position: static; }
+      .product-title { font-size: 24px; }
+      .price-big { font-size: 28px; }
+      .related-grid { grid-template-columns: repeat(2, 1fr); }
+      .trust-badges { flex-wrap: wrap; }
+      .trust-badge { flex: 0 0 calc(50% - 8px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo">DropVault</a>
+      <div class="nav-links">
+        <a href="/">Shop</a>
+        <a href="/cart" class="cart-btn">Cart <span class="cart-count" id="cartCount">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="breadcrumb">
+    <a href="/">Home</a> / <a href="/"><%= product.category %></a> / <%= product.name %>
+  </div>
+
+  <section class="product-layout">
+    <div class="gallery">
+      <div class="main-image" id="mainImage">
+        <img src="<%= product.images[0] %>" alt="<%= product.name %>" id="mainImg">
+      </div>
+      <div class="thumbnails">
+        <% product.images.forEach((img, i) => { %>
+          <div class="thumb <%= i === 0 ? 'active' : '' %>" onclick="changeImage('<%= img %>', this)">
+            <img src="<%= img %>" alt="<%= product.name %> view <%= i + 1 %>">
+          </div>
+        <% }); %>
+      </div>
+    </div>
+
+    <div class="product-info">
+      <div class="badge-row">
+        <% if (product.badge) { %><span class="badge"><%= product.badge %></span><% } %>
+      </div>
+      <div class="product-category"><%= product.category %></div>
+      <h1 class="product-title"><%= product.name %></h1>
+      <div class="rating-row">
+        <span class="stars"><% for(let i=0; i<5; i++) { %><%= i < Math.floor(product.rating) ? String.fromCharCode(9733) : String.fromCharCode(9734) %><% } %></span>
+        <span><%= product.rating %> out of 5</span>
+        <span>|</span>
+        <span><%= product.reviews.toLocaleString() %> reviews</span>
+      </div>
+
+      <div class="price-section">
+        <span class="price-big">$<%= product.price.toFixed(2) %></span>
+        <span class="price-old">$<%= product.originalPrice.toFixed(2) %></span>
+        <span class="price-save">Save $<%= (product.originalPrice - product.price).toFixed(2) %></span>
+      </div>
+
+      <div class="shipping-note">
+        <span>Free shipping</span> to EU & Switzerland | Arrives in 5-12 business days
+      </div>
+
+      <p class="description"><%= product.description %></p>
+
+      <ul class="features-list">
+        <% product.features.forEach(f => { %>
+          <li><span class="check-icon">&#10003;</span> <%= f %></li>
+        <% }); %>
+      </ul>
+
+      <% if (product.specs) { %>
+        <table class="specs-table">
+          <% Object.entries(product.specs).forEach(([key, val]) => { %>
+            <tr><td><%= key %></td><td><%= val %></td></tr>
+          <% }); %>
+        </table>
+      <% } %>
+
+      <button class="add-to-cart" id="addBtn" onclick="addToCart()">Add to Cart — $<%= product.price.toFixed(2) %></button>
+      <div class="added-feedback" id="addedMsg">Added to cart!</div>
+
+      <div class="trust-badges">
+        <div class="trust-badge"><div class="icon">&#128274;</div>Secure Checkout</div>
+        <div class="trust-badge"><div class="icon">&#128666;</div>Free Shipping</div>
+        <div class="trust-badge"><div class="icon">&#128260;</div>30-Day Returns</div>
+        <div class="trust-badge"><div class="icon">&#9989;</div>Quality Guarantee</div>
+      </div>
+    </div>
+  </section>
+
+  <% if (relatedProducts.length > 0) { %>
+    <section class="related-section">
+      <h2>You Might Also Like</h2>
+      <div class="related-grid">
+        <% relatedProducts.forEach(rp => { %>
+          <a href="/product/<%= rp.id %>" class="related-card">
+            <img src="<%= rp.images[0] %>" alt="<%= rp.name %>" loading="lazy">
+            <div class="related-card-body">
+              <div class="related-card-title"><%= rp.name %></div>
+              <div class="related-card-price">$<%= rp.price.toFixed(2) %></div>
+            </div>
+          </a>
+        <% }); %>
+      </div>
+    </section>
+  <% } %>
+
+  <footer class="footer">
+    <p>&copy; 2026 DropVault. All rights reserved. | <a href="#">Shipping</a> | <a href="#">Returns</a> | <a href="#">Contact</a></p>
+  </footer>
+
+  <script>
+    function changeImage(src, el) {
+      document.getElementById('mainImg').src = src;
+      document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    function addToCart() {
+      const cart = JSON.parse(localStorage.getItem('cart') || '[]');
+      const id = '<%= product.id %>';
+      const existing = cart.find(i => i.id === id);
+      if (existing) { existing.quantity = (existing.quantity || 1) + 1; }
+      else { cart.push({ id, name: '<%= product.name %>', price: <%= product.price %>, quantity: 1 }); }
+      localStorage.setItem('cart', JSON.stringify(cart));
+      document.getElementById('cartCount').textContent = cart.reduce((s, i) => s + (i.quantity || 1), 0);
+      const btn = document.getElementById('addBtn');
+      const msg = document.getElementById('addedMsg');
+      btn.style.display = 'none';
+      msg.style.display = 'block';
+      setTimeout(() => { btn.style.display = 'block'; msg.style.display = 'none'; }, 1500);
+    }
+
+    const cart = JSON.parse(localStorage.getItem('cart') || '[]');
+    document.getElementById('cartCount').textContent = cart.reduce((s, i) => s + (i.quantity || 1), 0);
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "eu-dropshipping-finder",
+  "version": "1.0.0",
+  "description": "Automated EU dropshipping product discovery and daily monitoring",
+  "main": "scripts/scraper.js",
+  "scripts": {
+    "init": "node scripts/init-db.js",
+    "scan": "node scripts/scraper.js",
+    "report": "node scripts/report-generator.js",
+    "start": "npm run init && npm run scan && npm run report"
+  },
+  "keywords": ["dropshipping", "ecommerce", "automation", "eu"],
+  "author": "Roshan Robert",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

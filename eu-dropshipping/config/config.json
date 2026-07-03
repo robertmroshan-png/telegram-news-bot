@@ -1,0 +1,99 @@
+{
+  "name": "EU Dropshipping Finder",
+  "version": "1.0.0",
+  "timezone": "Europe/Berlin",
+  "schedule": "0 6 * * *",
+  "database": {
+    "type": "sqlite",
+    "path": "../data/products.db"
+  },
+  "targets": {
+    "weight_max_g": 500,
+    "cost_min_usd": 1.50,
+    "cost_max_usd": 8.00,
+    "margin_target_pct": 250,
+    "retail_price_min_eur": 15,
+    "retail_price_max_eur": 50,
+    "shipping_cost_max_eur": 3.00,
+    "shipping_days_max": 14
+  },
+  "sources": {
+    "aliexpress": {
+      "enabled": true,
+      "url": "https://ds.aliexpress.com/find-products",
+      "categories": [
+        "phone-accessories",
+        "beauty-personal-care",
+        "kitchen-dining",
+        "office-supplies",
+        "pet-supplies"
+      ],
+      "filters": {
+        "shipping_location": "EU",
+        "rating_min": 4.5,
+        "weight_max": 500
+      }
+    },
+    "amazon_eu": {
+      "enabled": true,
+      "markets": ["de", "uk", "fr"],
+      "categories": [
+        "phone-accessories",
+        "beauty",
+        "kitchen",
+        "office"
+      ]
+    },
+    "tiktok": {
+      "enabled": true,
+      "hashtags": [
+        "TikTokMadeMeBuyIt",
+        "tiktokshop",
+        "ProductReview"
+      ],
+      "regions": ["EU"]
+    },
+    "google_trends": {
+      "enabled": true,
+      "lookback_days": 14,
+      "regions": ["DE", "GB", "FR", "CH"]
+    }
+  },
+  "suppliers": {
+    "tier1": [
+      {
+        "name": "CJ Dropshipping",
+        "url": "https://www.cjdropshipping.com",
+        "warehouse": "Czech Republic",
+        "shipping_days": 5
+      },
+      {
+        "name": "Zendrop",
+        "url": "https://www.zendrop.com",
+        "warehouse": "EU",
+        "shipping_days": 7
+      }
+    ],
+    "tier2": [
+      {
+        "name": "AliExpress Business",
+        "url": "https://ds.aliexpress.com",
+        "warehouse": "China",
+        "shipping_days": 10
+      }
+    ]
+  },
+  "alerts": {
+    "enabled": true,
+    "email": "roshanmrobert@gmail.com",
+    "slack_webhook": null,
+    "threshold_tiktok_score": 70,
+    "threshold_margin_pct": 300
+  },
+  "reporting": {
+    "daily_report": true,
+    "weekly_digest": true,
+    "output_format": ["csv", "json", "markdown"],
+    "save_path": "../reports/"
+  }
+}

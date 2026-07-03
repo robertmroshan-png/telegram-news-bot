@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "ecommerce-dropshipping-product-research",
+  "installedVersion": "1.0.1",
+  "installedAt": 1783041887475,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "91f00513bb50a792534778ba2e5f9509a9b346075761cbbe0ba8b2f83f73486c",
+    "integrity": "sha256-kfAFE7tQp5JTR3i6Ll+VCamzRgdXYcu+C6iy+D9zSGw="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "204a307170d9cb7d6299e52f45d154121fd56fc12a49e183e0e79083a2c8cc21"
+  }
+}

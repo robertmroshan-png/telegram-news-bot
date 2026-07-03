@@ -1,0 +1,655 @@
+{
+  "version": 1,
+  "skills": {
+    "firecrawl-cli": {
+      "version": "1.0.0",
+      "installedAt": 1783037419439,
+      "registry": "https://clawhub.ai",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "b3891e22460bf343ff3a3a11bea5c1fcaa7255f465f71e7cf02d09b236d105f5",
+        "integrity": "sha256-s4keIkYL80P/OjoRvqXB/KpyVfRl9x588C0JsjbRBfU="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "536073db8e7ae8d22f9e43f1133d25737f06213271fbc7e53517f6a786e3f4e7"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/firecrawl-cli/card?ownerHandle=yash-kavaiya&version=1.0.0",
+          "sha256": "548aac00a739162286b76cd80327ed09540d20be480c2b597f7e542e675b1b2e",
+          "size": 2106,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "c6864be2d45595250f51b973e76913d95d0059c2cf07d02520958ff08c589cb7",
+          "bundleFingerprints": [
+            "705ac23e574cddd541ba0505b01c68f9f0da93a33c1ae908d2c6f0c4cb468763"
+          ],
+          "files": [
+            {
+              "path": "references/commands.md",
+              "size": 6081,
+              "sha256": "4cde20be9459e27c92419296cb6a4ecad0851c99cd36ee029975fb70d4591a3b",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 2819,
+              "sha256": "536073db8e7ae8d22f9e43f1133d25737f06213271fbc7e53517f6a786e3f4e7",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This is a transparent Firecrawl CLI reference skill, with expected third-party web scraping and browser automation risks that users should manage deliberately.",
+          "model": "gpt-5.5",
+          "checkedAt": 1779978212589,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777525941835
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": null,
+              "analysis": null,
+              "source": "engines",
+              "scanner": null,
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 66
+              },
+              "checkedAt": 1780085974341
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 0,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 0,
+              "scannerVersion": "2.0.0",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1779978174596
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    },
+    "ecommerce-dropshipping-product-research": {
+      "version": "1.0.1",
+      "installedAt": 1783041887475,
+      "registry": "https://clawhub.ai",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "91f00513bb50a792534778ba2e5f9509a9b346075761cbbe0ba8b2f83f73486c",
+        "integrity": "sha256-kfAFE7tQp5JTR3i6Ll+VCamzRgdXYcu+C6iy+D9zSGw="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "204a307170d9cb7d6299e52f45d154121fd56fc12a49e183e0e79083a2c8cc21"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/ecommerce-dropshipping-product-research/card?ownerHandle=harrylabsj&version=1.0.1",
+          "sha256": "37a53b30abd1ecca2e05d5e8f41e9824539c5498cbc6b5fb573009741ac0acec",
+          "size": 2292,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "c419c23007dc54ba54e1560fd9a82dc9105e2d152a102dd9a0dac91fbb3c7d30",
+          "bundleFingerprints": [
+            "57d7723d82a6f47798558a321af4f22a8e5b4bf7476718537b6f35493ba2ef1a"
+          ],
+          "files": [
+            {
+              "path": "ACCEPTANCE.md",
+              "size": 248,
+              "sha256": "841378dc01170af9f1af331add7bf2a1a2f14e1f28081628ab817f19253566e5",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "README.md",
+              "size": 1975,
+              "sha256": "9dd4f12a266d60de7ff3ad8e0da0a7c1360f3cae5415b85d2fd693baa412abcb",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 3835,
+              "sha256": "204a307170d9cb7d6299e52f45d154121fd56fc12a49e183e0e79083a2c8cc21",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "_meta.json",
+              "size": 158,
+              "sha256": "782856cc28fd0112ea82ddeabe9906d91d43db824a82e1a4c122ec7be3b192d0",
+              "contentType": "application/json"
+            },
+            {
+              "path": "handler.py",
+              "size": 6047,
+              "sha256": "2d7103897788e19b08d51773527920eec2e45a61edd4b301752db13ca3110d37",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "skill.json",
+              "size": 581,
+              "sha256": "ee58d5cb84b84c8090b4b0277b103fde85188b7a018bd38274435f54d30db176",
+              "contentType": "application/json"
+            },
+            {
+              "path": "tests/test_handler.py",
+              "size": 1770,
+              "sha256": "c2451008ca381cc6fc7dc8b60422a6286d4b1d5a08ac1dd2e4f14314cd5b1068",
+              "contentType": "text/plain"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This skill is a local dropshipping product-scoring helper with no evidence of credential use, network access, persistence, or destructive behavior.",
+          "model": "gpt-5.5",
+          "checkedAt": 1782065011758,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.25",
+              "checkedAt": 1782057988941
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": null,
+              "analysis": null,
+              "source": "engines",
+              "scanner": null,
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 64
+              },
+              "checkedAt": 1782061906392
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 13,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 1,
+              "scannerVersion": "2.2.3",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1782064978812
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    },
+    "ecommerce-trend-radar": {
+      "version": "1.0.1",
+      "installedAt": 1783041894450,
+      "registry": "https://clawhub.ai",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "b04d29482a87039c3aef7596e98c97a7dec6c23b1d432b0d3735bf92f608d6d6",
+        "integrity": "sha256-sE0pSCqHA5w673WW6YyXp97GwjsdQysNNzW/kvYI1tY="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "30d19f7f476f27a7f409712ed13f924e8b0112cfd6739b9d248509e552a83f9d"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": false,
+        "decision": "fail",
+        "reasons": [
+          "security.status_not_clean"
+        ],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/ecommerce-trend-radar/card?ownerHandle=ai-gaoqian&version=1.0.1",
+          "sha256": "245670171eb03755b0b0e1c34106778102b0ebde00bd8fa47ee3e4b5c0eebfc2",
+          "size": 1972,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "f9bd5f5fedf7cd519cd0975c59866cea4a72ca8dc8b45f5d90036181b4a01951",
+          "bundleFingerprints": [
+            "c9ea5153e27cd45b4f94d1564e8512d9fb675aa9d3a5ad22e1286b545dc54b50"
+          ],
+          "files": [
+            {
+              "path": "references/ecommerce-trend-radar.json",
+              "size": 19605,
+              "sha256": "306bedb9e588a2e31cf7b5655bbbfa5e8bb26675fb054841ad6ceeca2ea1b625",
+              "contentType": "application/json"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 7914,
+              "sha256": "30d19f7f476f27a7f409712ed13f924e8b0112cfd6739b9d248509e552a83f9d",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "suspicious",
+          "passed": false,
+          "rawStatus": "suspicious",
+          "verdict": "suspicious",
+          "confidence": "high",
+          "summary": "The skill is mostly a documented e-commerce research helper, but its paid-use flow tells clients to send payment credentials over plain HTTP.",
+          "model": "gpt-5.5",
+          "checkedAt": 1780810162778,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.24",
+              "checkedAt": 1780807124008
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": null,
+              "analysis": null,
+              "source": "engines",
+              "scanner": null,
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 64
+              },
+              "checkedAt": 1780807307753
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 20,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 2,
+              "scannerVersion": "2.1.1",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1780810142059
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    },
+    "seo-keyword-researcher": {
+      "version": "1.0.0",
+      "installedAt": 1783041900576,
+      "registry": "https://clawhub.ai",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "9444cdd7ed3cd1e6cb45f2ee0e6bd830388d4dc4bc6c1d012b90ca63ea57c696",
+        "integrity": "sha256-lETN1+080ebLRfLuDmvYMDiNTcS8bB0BK5DKY+pXxpY="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "43d8ec6f7b303abf362581b5c62861aba783bf5f6776d9fdafb19e3c82939fe9"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/seo-keyword-researcher/card?ownerHandle=kryzl19&version=1.0.0",
+          "sha256": "46020e7b01c1e2e1f78469746a549e569fd383a395054f921b081d14b923a7e2",
+          "size": 2078,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "bc1cab963cd130530c00838e995e3e4d1e1d2f22f4c15611aae395c357ee95a8",
+          "bundleFingerprints": [
+            "9f22386548277610b2e51fe700a8264ccab9686cf4a68bb9340b12b12bb4e88c"
+          ],
+          "files": [
+            {
+              "path": "SKILL.md",
+              "size": 2048,
+              "sha256": "43d8ec6f7b303abf362581b5c62861aba783bf5f6776d9fdafb19e3c82939fe9",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/keyword-research-methods.md",
+              "size": 1566,
+              "sha256": "70f5e74237b157d461e9b59100248e1c44e2f3a0f65ad1a10a2ca2c6600f833f",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/seo-checklist.md",
+              "size": 1556,
+              "sha256": "e19e859f79eccc3242c7f2012dbe467d5329c91edfc4a2409654939cd965360d",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This skill is a straightforward SEO keyword research helper that uses web search for its stated purpose and shows no hidden installation, persistence, or destructive behavior.",
+          "model": "gpt-5.5",
+          "checkedAt": 1779980402062,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777526648902
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": null,
+              "analysis": null,
+              "source": "engines",
+              "scanner": null,
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 66
+              },
+              "checkedAt": 1780086581722
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 10,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 1,
+              "scannerVersion": "2.0.0",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1779980374616
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    },
+    "youtube-to-blog": {
+      "version": "1.0.0",
+      "installedAt": 1783041907575,
+      "registry": "https://clawhub.ai",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "f1711f238c0bed72e9b4d54b939a8cddf6697f53c3e14f647863b83f22cd1f9e",
+        "integrity": "sha256-8XEfI4wL7XLptNVLk5qM3fZpf1PD4U9keGO4PyLNH54="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "9e50831d321c460ef29a3d8104ed9828c7c014825b3be193a2155eb351d766ec"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/youtube-to-blog/card?ownerHandle=tetsuakira-vk&version=1.0.0",
+          "sha256": "289f89ef75bd8bbab824749da52e92ff30704d30e926642e9303772389495ac4",
+          "size": 2239,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "237067f58cb894203c52ecabac603550430f92b57deb9b30b2639459d4eddbde",
+          "bundleFingerprints": [
+            "54d18c2b5f35916450131f2b6955d17c76b71314ace6a01d2b4eaf128c22e5f4"
+          ],
+          "files": [
+            {
+              "path": "README.md",
+              "size": 2925,
+              "sha256": "a48ab0ac76ce3d538df9e6191b7b2090a58530486ff4b2a5e2623f445ccfe297",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 4728,
+              "sha256": "9e50831d321c460ef29a3d8104ed9828c7c014825b3be193a2155eb351d766ec",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This is a plain instruction-only writing skill that fetches or uses a provided YouTube transcript to draft a blog post, with no hidden code or persistence found.",
+          "model": "gpt-5.5",
+          "checkedAt": 1779978793573,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777526622120
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": null,
+              "analysis": null,
+              "source": "engines",
+              "scanner": null,
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 63
+              },
+              "checkedAt": 1780086561822
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 10,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 1,
+              "scannerVersion": "2.0.0",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1779978759865
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    },
+    "deep-research-prime": {
+      "version": "0.1.0",
+      "installedAt": 1783041931327,
+      "registry": "https://clawhub.ai",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "40d2e5f65960d57bc387be8e8a34ce312017b249e970451b8c8a45ca4e8dd7b9",
+        "integrity": "sha256-QNLl9llg1XvDh76OijTOMSAXsknpcEUbjIpFyk6N17k="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "6d095909960d1a146e054fa82db67dd31c30a54b24eabd8b2ed869ac1b9cca4d"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/deep-research-prime/card?ownerHandle=realroc&version=0.1.0",
+          "sha256": "3149687c8e1602af6c98b3478f896d40966cdcfba8d5051e9c2b0fcff25f5327",
+          "size": 1864,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "e22cb4d601cf5c70958440bd9de6e97200d5cdb3eb3ac6df9670d28c21f2f5bd",
+          "bundleFingerprints": [
+            "b2e0f3abbea9367f541d5ba4d880a95dd3a8f0687adcd95cbac8666ced93bd2a"
+          ],
+          "files": [
+            {
+              "path": "SKILL.md",
+              "size": 14811,
+              "sha256": "6d095909960d1a146e054fa82db67dd31c30a54b24eabd8b2ed869ac1b9cca4d",
+              "contentType": "text/plain"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This is an instruction-only deep research skill that delegates searches and hands back research artifacts, with no code, persistence, credentials, or hidden install behavior.",
+          "model": "gpt-5.5",
+          "checkedAt": 1779967925878,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777525159390
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": "benign",
+              "analysis": "Type: OpenClaw Skill\nName: deep-research-prime\nVersion: 0.1.0\n\nThe OpenClaw skill bundle defines a 'Deep Research Leader Agent' designed to decompose complex research tasks, delegate them to specialized subordinate agents (e.g., web search, academic search, financial search), synthesize results, and report findings. All instructions and tool calls (`shallow_search`, `call_web_search_agent`, `read_wiki_document`, `create_wiki_document`, `submit_result`) are consistent with its stated purpose of information gathering and reporting. The skill explicitly limits tool calls to 'available_tools' and mandates full information handover, indicating a focus on transparency and controlled execution. While external network access and document handling are inherent to its function, there is no evidence of malicious intent such as data exfiltration, unauthorized execution, persistence, or prompt injection against the agent itself for harmful purposes.",
+              "source": "palm",
+              "scanner": "code_insight",
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 65
+              },
+              "checkedAt": 1779164180692
+            },
+            "skillSpector": {
+              "status": "suspicious",
+              "rawStatus": "suspicious",
+              "score": 25,
+              "severity": "MEDIUM",
+              "recommendation": "CAUTION",
+              "issueCount": 1,
+              "scannerVersion": "2.0.0",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1779967888041
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    }
+  }
+}

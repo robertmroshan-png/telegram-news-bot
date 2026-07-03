@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Successful - Elite Shop</title>
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+        .success-container {
+            max-width: 600px;
+            margin: 100px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .success-icon {
+            font-size: 120px;
+            margin-bottom: 30px;
+            animation: bounce 1s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .success-title {
+            font-size: 42px;
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+
+        .success-message {
+            font-size: 18px;
+            color: var(--text);
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        .order-info {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            text-align: left;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid white;
+        }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .info-label {
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        .info-value {
+            color: var(--dark);
+            font-weight: 600;
+        }
+
+        .next-steps {
+            background: #ecfdf5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .next-steps h3 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .next-steps ul {
+            list-style: none;
+            text-align: left;
+        }
+
+        .next-steps li {
+            padding: 8px 0;
+            color: var(--text);
+        }
+
+        .next-steps li:before {
+            content: '✓ ';
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            padding: 15px 30px;
+            border: 2px solid var(--primary);
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: var(--light);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>⚡ ELITE</h1>
+                <p>Premium Essentials</p>
+            </div>
+            <div class="nav-links">
+                <a href="/">Shop</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="success-container">
+        <div class="success-icon">🎉</div>
+
+        <h1 class="success-title">Order Placed Successfully!</h1>
+
+        <p class="success-message">
+            Thank you for your purchase! Your order has been confirmed and will be shipped shortly.
+        </p>
+
+        <div class="order-info">
+            <div class="info-row">
+                <span class="info-label">Order Number</span>
+                <span class="info-value"><%= orderId || '#ORD-2026-001' %></span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Status</span>
+                <span class="info-value" style="color: var(--secondary);">✓ Confirmed</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Expected Delivery</span>
+                <span class="info-value">3-7 Business Days</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Tracking</span>
+                <span class="info-value">Email sent to you</span>
+            </div>
+        </div>
+
+        <div class="next-steps">
+            <h3>What Happens Next</h3>
+            <ul>
+                <li>Confirmation email with order details sent immediately</li>
+                <li>Your order is being prepared for shipment</li>
+                <li>Tracking number will be provided via email</li>
+                <li>You'll receive your items within 3-7 business days</li>
+                <li>30-day money back guarantee applies</li>
+            </ul>
+        </div>
+
+        <div class="action-buttons">
+            <a href="/" class="btn-primary">Continue Shopping</a>
+            <a href="/" class="btn-secondary">View Order Status</a>
+        </div>
+
+        <p style="color: var(--text-light); margin-top: 40px; font-size: 14px;">
+            Questions? Contact us at support@elite-shop.com or call +1-800-ELITE-SHOP
+        </p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>Premium products for everyday life, carefully curated and shipped fast across Europe.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Elite Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "youtube-to-blog",
+  "installedVersion": "1.0.0",
+  "installedAt": 1783041907575,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "f1711f238c0bed72e9b4d54b939a8cddf6697f53c3e14f647863b83f22cd1f9e",
+    "integrity": "sha256-8XEfI4wL7XLptNVLk5qM3fZpf1PD4U9keGO4PyLNH54="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "9e50831d321c460ef29a3d8104ed9828c7c014825b3be193a2155eb351d766ec"
+  }
+}

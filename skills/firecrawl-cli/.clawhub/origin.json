@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "firecrawl-cli",
+  "installedVersion": "1.0.0",
+  "installedAt": 1783037419439,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "b3891e22460bf343ff3a3a11bea5c1fcaa7255f465f71e7cf02d09b236d105f5",
+    "integrity": "sha256-s4keIkYL80P/OjoRvqXB/KpyVfRl9x588C0JsjbRBfU="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "536073db8e7ae8d22f9e43f1133d25737f06213271fbc7e53517f6a786e3f4e7"
+  }
+}

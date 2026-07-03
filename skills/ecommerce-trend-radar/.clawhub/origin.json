@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "ecommerce-trend-radar",
+  "installedVersion": "1.0.1",
+  "installedAt": 1783041894450,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "b04d29482a87039c3aef7596e98c97a7dec6c23b1d432b0d3735bf92f608d6d6",
+    "integrity": "sha256-sE0pSCqHA5w673WW6YyXp97GwjsdQysNNzW/kvYI1tY="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "30d19f7f476f27a7f409712ed13f924e8b0112cfd6739b9d248509e552a83f9d"
+  }
+}
