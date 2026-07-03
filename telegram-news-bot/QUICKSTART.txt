@@ -1,0 +1,137 @@
+================================================================================
+TELEGRAM NEWS DIGEST BOT — QUICKSTART (5 MINUTES)
+================================================================================
+
+STEP 1: CREATE TELEGRAM BOT
+──────────────────────────
+1. Open Telegram, search for @BotFather
+2. Send /newbot
+3. Name: "News Digest Bot"
+4. Username: "your_news_digest_bot_<yourname>" (must be unique)
+5. Copy the BOT_TOKEN and save it (looks like: 123456:ABC...)
+
+
+STEP 2: GET YOUR TELEGRAM USER ID
+─────────────────────────────────
+1. Open Telegram, search for @userinfobot
+2. Send any message
+3. It replies with your User ID (e.g., 8974456270)
+4. Save this number
+
+
+STEP 3: GET CLAUDE API KEY
+──────────────────────────
+1. Go to https://console.anthropic.com/
+2. Sign in or create account
+3. Click "API keys" in sidebar
+4. Click "Create Key"
+5. Copy and save your API key
+
+
+STEP 4: INSTALL PROJECT
+───────────────────────
+mkdir telegram-news-bot && cd telegram-news-bot
+
+# Download all files from:
+# /Users/roshanrobert/.openclaw/workspace/telegram-news-bot/
+
+python3 -m venv venv
+source venv/bin/activate    # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+
+
+STEP 5: CREATE .env FILE
+────────────────────────
+cp .env.example .env
+
+# Edit .env and fill in:
+BOT_TOKEN=your_bot_token_from_step_1
+AUTHORIZED_USERS=your_user_id_from_step_2
+ANTHROPIC_API_KEY=your_api_key_from_step_3
+
+# Optional (defaults shown):
+DELIVERY_TIME=22:00
+TIMEZONE=Europe/Zurich
+WEATHER_CITIES=Zurich,New Delhi
+
+
+STEP 6: START THE BOT
+─────────────────────
+python main.py
+
+# You should see:
+# Starting News Digest Bot...
+# Bot is running...
+
+# Keep terminal open (bot runs in foreground)
+
+
+STEP 7: TEST IN TELEGRAM
+────────────────────────
+1. Open Telegram
+2. Find your bot (search for @your_news_digest_bot_<username>)
+3. Send: /start
+   → Should see welcome message with command list
+4. Send: /digest
+   → Should get full digest in a few seconds
+
+
+✅ YOU'RE DONE!
+
+The bot will now:
+- Send digest daily at DELIVERY_TIME (default 22:00)
+- Respond to /digest for on-demand digest
+- Support /settime, /addcity, /removecity commands
+
+
+NEXT STEPS
+──────────
+To keep bot running 24/7:
+
+📱 On Mac (LaunchAgent):
+   See SETUP.md section "Run on Your Laptop 24/7"
+
+🪟 On Windows (Task Scheduler):
+   See SETUP.md section "Run on Your Laptop 24/7"
+
+☁️ On Cloud (Render.com):
+   See SETUP.md section "Deploy to Free Cloud"
+
+
+TROUBLESHOOTING
+───────────────
+❌ "BOT_TOKEN not set in .env file"
+   ✓ Make sure you copied .env.example to .env
+   ✓ Fill in all values (no empty lines)
+
+❌ "No module named 'telegram'"
+   ✓ Activate venv: source venv/bin/activate
+   ✓ Re-run: pip install -r requirements.txt
+
+❌ Bot not responding
+   ✓ Make sure python main.py is still running
+   ✓ Check terminal for error messages
+
+❌ Digest not sending at scheduled time
+   ✓ Verify DELIVERY_TIME=HH:MM format
+   ✓ Check TIMEZONE is correct
+   ✓ Make sure bot process is running
+
+
+FULL DOCUMENTATION
+──────────────────
+README.md        — Features & overview
+SETUP.md         — Complete setup guide
+ARCHITECTURE.md  — How the code works
+SAMPLE_DIGEST.txt— Example digest output
+
+
+QUESTIONS?
+──────────
+1. Check SETUP.md troubleshooting section
+2. Review logs (printed to terminal while bot runs)
+3. Edit LOG_LEVEL=DEBUG in .env for more verbose output
+
+================================================================================
+Ready to build? Start with: python main.py
+================================================================================
