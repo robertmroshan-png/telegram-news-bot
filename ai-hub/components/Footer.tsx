@@ -45,23 +45,23 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-4">Resources</h4>
             <ul className="space-y-2 text-sm text-slate-400">
               <li>
-                <Link href="/guides" className="hover:text-slate-100">
-                  Installation Guides
-                </Link>
-              </li>
-              <li>
                 <Link href="/compare" className="hover:text-slate-100">
                   Compare AI
                 </Link>
               </li>
               <li>
-                <Link href="/tutorials" className="hover:text-slate-100">
-                  Tutorials
+                <Link href="/benchmarks" className="hover:text-slate-100">
+                  Benchmarks
                 </Link>
               </li>
               <li>
-                <Link href="/docs" className="hover:text-slate-100">
-                  Documentation
+                <Link href="/hardware-calculator" className="hover:text-slate-100">
+                  Hardware Calculator
+                </Link>
+              </li>
+              <li>
+                <Link href="/models" className="hover:text-slate-100">
+                  All Models
                 </Link>
               </li>
             </ul>
